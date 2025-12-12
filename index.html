@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>Joshua Ulofoshio - Portfolio</title>
+
+  <!-- Bootstrap 4-->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+
+  <!-- Portfolio CSS-->
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const revealElements = document.querySelectorAll('#about, #projects, #instagram');
+
+    function revealOnScroll() {
+      for (let el of revealElements) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('reveal');
+        }
+      }
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll(); 
+  });
+</script>
+<body>
+  <div class ="hero-bg">
+    <section id="title">
+      
+        <!-- Nav Bar --> 
+        <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+          <a class="navbar-brand" href="#">Joshua Ulofoshio</a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+              <li class="nav-item active">
+                <a class="nav-link" href="#about">About <span class="sr-only">(current)</span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#resume">Resume</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <!-- Title -->
+        <header class ="jumbotron text-center mb-0 custom-jumbo">
+          <h1 class="display-4">My Portfolio</h1>
+          <p class="lead"> Undergraduate Human Biology Student at UCSD | San Diego, CA </p>
+        </header>
+    </section>
+  </div>
+
+      <!-- About -->
+      <section id="about" class="container py-5">
+        <div class="row">
+          <div class="col-lg-6">
+            <h2>About Me</h2>
+            <p>Hi! My name is Joshua Ulofoshio, and I'm a Human Biology Student at the University of San Diego, California. I'm a Pre-Med Student with an interst in Orthopedics. Outside of my medical and academic endeavors, I work as a Growth Marketer and Content Creator for Mindgrasp AI, an AI studytool for students.</p>
+          </div>
+          <div class="col-lg-6">
+            <img class="img-fluid profile-pic" src="Images/Headshot.JPG" alt="Profile Picture">
+          </div>
+        </div>
+      </section>
+      <!-- Projects -->
+   <section id="projects" class="container py-5 projects-section">
+        <h2 class="text-center">Projects</h2>
+          <div class="row">
+
+      <div class="col-md-4">
+        <div class="card project-card">
+          <img src="Images/StudyBuddy.png" class="card-img-top" alt="Project Image">
+          <div class="card-body">
+            <h5 class="card-title">StudyBuddy</h5>
+            <p class="card-text">A mobile app that helps students find study partners based on shared courses and study habits.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card project-card">
+          <img src="Images/DiceGame.png" class="card-img-top" alt="Project Image">
+          <div class="card-body">
+            <h5 class="card-title">JavaScript Dice Game</h5>
+            <p class="card-text">A simple web-based dice game built using JavaScript, HTML, and CSS.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card project-card">
+          <img src="Images/MindGrasp.png" class="card-img-top" alt="Project Image">
+          <div class="card-body">
+            <h5 class="card-title">Study.Unc Instagram Account</h5>
+            <p class="card-text">An Instagram account dedicated to sharing study tips, motivational content, and academic resources for students. I create branded and sponsored UGC content for MindGrasp.AI</p>
+          </div>
+      </div>
+       </div>
+    </section>
+      <!-- Resume -->
+      <section id="resume" class="container py-5 resume-section text-center">
+        <h2>Resume</h2>
+        <a href="COGS3Resume.pdf" target="_blank" class="btn resume-btn">View My Resume</a>
+      </section>
+
+      <section id="instagram" class="container instagram-section py-5">
+  <div class="text-center mb-4">
+    <h2>Follow My Work</h2>
+    <p class="ig-subtext">See my growth marketing & content creation for MindGrasp AI</p>
+  </div>
+
+  <div class="text-center">
+    <a href="https://instagram.com/study.unc" target="_blank" class="ig-link">
+      <i class="fab fa-instagram ig-icon"></i>
+      @study.unc
+    </a>
+  </div>
+</section>
+
+      <!-- Footer -->
+      <footer id="footer" class="text-center py-4">
+        <p>&copy; 2024 Joshua Ulofoshio. All rights reserved.</p>
+      </footer>
+  <!-- Bootstrap JS and dependencies -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+
+</body>
+</html>

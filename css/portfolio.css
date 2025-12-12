@@ -1,0 +1,246 @@
+
+/* Profile Picture */
+.profile-pic {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+
+  /* Shadow effect */ 
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Title Header */
+  header .display-4 {
+    font-family: "BBH Bartle", sans-serif;
+    font-weight: 500;
+    font-size: clamp(2rem, 5vw, 4rem);
+    color: #3F2305 ;
+  }
+  
+  /* Full-width beige background behind navbar + hero */
+.hero-bg {
+    background-color: #F4EEDA;   /* your beige */
+    width: 100%;
+}
+
+/* Remove any jumbotron background so beige shows cleanly */
+.custom-jumbo {
+    background: transparent !important;
+    padding: 60px 0;
+}
+
+/* About Me Section */
+  body {
+    font-family: "Raleway", sans-serif;
+    scroll-behavior: smooth;
+  }
+/*Navbar Styles */
+  .custom-navbar {
+    background-color: #3F2305 !important;
+}
+
+  .custom-jumbo{
+    background-color: #F8F3E7 !important;
+  }
+  
+  .navbar-dark .navbar-toggler-icon{
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+  h1,h2,h3, .navbar-brand {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 400;
+    color: #3F2305 ;
+  }
+
+  .card-title {
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+  }
+
+  .card img {
+    height: 200px;
+    object-fit: cover;
+  }
+
+  /* Zoom effect on project cards */
+  .project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px 24px rgba(0, 0, 0, 0.15)
+  }
+
+  /* Project Section */
+  .projects-section {
+    background-color: #DFD7BF;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    border-radius: 40px;
+  }
+
+  .project-card:hover {
+    transform: scale(1.05);
+  }
+
+  .card {
+    border-radius: 18px !important;
+    overflow: hidden;
+    border: none !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-img-top {
+    border-radius: 18px 18px 0 0 !important;
+  }
+
+  #projects h2 {
+   font-size: 2.8rem;
+   font-weight: 600;
+   margin-bottom: 25px;
+   color: #3F2305;
+}
+/* About section updates */
+#about {
+  background-color: #FAF7F1; 
+  padding: 80px 60px;
+  border-radius: 40px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* Make text bigger + cleaner */
+#about p {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: #333;
+}
+
+/* About title styling */
+#about h2 {
+  font-size: 2.4rem;
+  font-weight: 600;
+  position: relative;
+  margin-bottom: 25px;
+}
+
+#about h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #3F2305;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  border-radius: 2px;
+}
+
+#about,#projects {
+  background-color: #FAF7F1;
+  border-radius: 40px;
+  padding: 80px 60px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+  margin-bottom: 100px;
+}
+
+.reveal {
+  opacity: 1 !important;
+  transform: translateY(0px) !important;
+}
+
+/* Instagram Section */
+.instagram-section {
+  background-color: #FAF7F1;
+  border-radius: 40px;
+  padding: 80px 60px;
+  margin-bottom: 100px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.instagram-section.reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.instagram-section h2 {
+  font-size: 2.5rem;
+  color: #3F2305;
+  font-weight: 600;
+}
+
+.ig-subtext {
+  font-size: 1.15rem;
+  color: #5c4a3a;
+  margin-bottom: 25px;
+}
+
+.ig-link {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #C13584;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.ig-link:hover {
+  color: #8a2e68;
+  text-decoration: none;
+  transform: scale(1.05);
+}
+
+.ig-icon {
+  font-size: 2.2rem;
+  margin-right: 12px;
+  vertical-align: middle;
+  color: #E4405F;
+}
+
+.resume-section {
+  margin-top: 60px;
+  margin-bottom: 80px;
+}
+
+.resume-btn {
+  background-color: #3F2305;
+  color: #F4EEDA;
+  font-size: 1.2rem;
+  padding: 12px 30px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.resume-btn:hover {
+  background-color: #5c4a3a;
+  color: #F4EEDA;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+#resume h2 {
+  font-size: 2.5rem;
+  color: #3F2305;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
